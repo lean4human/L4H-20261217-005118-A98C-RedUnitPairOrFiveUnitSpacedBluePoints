@@ -9,5 +9,38 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005118-A98C-RedUnitPairOrFiveUnitSpacedBluePoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f8ed5d03f28eab530051ac53c6099727ccb5b3d87eeb510958e319fe1a37c02c",
+      "source": {
+        "revision": "c67ec58a3cf747d05ef3260e9c3f0388885c6f1f",
+        "path": "README.md",
+        "sha256": "4f0a855c63574b360e1a9c66bdd707ae2b8d577741267948fb8962e45453259f",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham",
+          "Peter Montgomery",
+          "Bruce L. Rothschild",
+          "Joel Spencer",
+          "Ernst G. Straus"
+        ],
+        "locator": "Euclidean Ramsey Theorems, II, Section 2, printed p. 535, paragraph beginning “Other open questions arise from Theorems 1 and 2.”",
+        "prior_credit": "Erdős and coauthors raised the question after Theorem 1′ on four blue points. Sergei Tsaturian proved the five-point assertion in 2017, Theorem 1."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose the Euclidean plane $\\mathbb{R}^2$ is colored red and blue so that no two red points are at distance $1$. Must there be five blue points of the form $a+j d$ for $j\\in\\{0,1,2,3,4\\}$, with $a,d\\in\\mathbb{R}^2$ and $\\lVert d\\rVert_2=1$?",
+          "title": "The planar Euclidean Ramsey question for five unit-spaced blue points",
+          "value": "The assertion strengthens the four-point guarantee to five points and yields a lower bound of six for the least length that a coloring can avoid."
+        },
+        "zh": {
+          "statement": "将欧氏平面 $\\mathbb{R}^2$ 染成红蓝两色，使任意两个红点之间的距离都不等于 $1$。是否必然存在五个蓝点，依次写成 $a+j d$，其中 $j\\in\\{0,1,2,3,4\\}$，$a,d\\in\\mathbb{R}^2$，且 $\\lVert d\\rVert_2=1$？",
+          "title": "平面欧氏拉姆齐问题中的五个蓝色单位间距共线点",
+          "value": "这一命题把必然出现的蓝点数从四个提高到五个，从而给出可规避长度最小值的下界六。"
+        }
+      }
+    }
+  }
 }
